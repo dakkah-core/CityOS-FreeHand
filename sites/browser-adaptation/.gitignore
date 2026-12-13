@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.openai/hosting.json
+public/vendor/cityos/*.wasm
+public/vendor/esbuild-browser.mjs
+public/vendor/esbuild.wasm
+public/vendor/esbuild-LICENSE.md
+public/vendor/just-bash-runtime.mjs
+public/vendor/just-bash-browser.mjs
+public/vendor/just-bash-LICENSE.txt
+public/vendor/just-bash-runtime.mjs.LEGAL.txt
